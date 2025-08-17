@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Tab Shortcut Customizer",
+  "version": "1.2",
+  "description": "Provides commands to remap tab-closing shortcuts.",
+  "permissions": ["tabs"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "commands": {
+    "close_tab": {
+      "suggested_key": {
+        "default": "Alt+W",
+        "mac": "Alt+W"
+      },
+      "description": "Close the current tab"
+    },
+    "do_nothing": {
+      "description": "Do Nothing (Assign Ctrl+W to this to disable it)"
+    }
+  }
+}
